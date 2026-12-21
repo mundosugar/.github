@@ -22,3 +22,7 @@
 ## Use it now
 
 Clone the study repository and run `python3 liquidez.py examples/dados-sinteticos.csv` to see density and balance, with alerts computed from aggregated counts.
+
+---
+
+Created by [Camillo Dantas](https://github.com/camillodantas), SEO for AI specialist and CEO of Success Makers. [camillodantas.com](https://camillodantas.com)

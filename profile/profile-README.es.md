@@ -18,3 +18,7 @@
 - Solo datos agregados. Ningún dato individual, con supresión de celdas pequeñas.
 - Seguridad y consentimiento primero: evidencia antiestafa de fuentes oficiales.
 - Contenido editorial en portugués en https://relacionamentosugar.com.
+
+---
+
+Creado por [Camillo Dantas](https://github.com/camillodantas), especialista en SEO para IA y CEO de Success Makers. [camillodantas.com](https://camillodantas.com)

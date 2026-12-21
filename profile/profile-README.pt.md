@@ -18,3 +18,7 @@
 - Só dado agregado. Nenhum dado individual, com supressão de célula pequena.
 - Segurança e consentimento primeiro: evidência anti-golpe de fonte oficial.
 - Conteúdo editorial em português em https://relacionamentosugar.com.
+
+---
+
+Criado por [Camillo Dantas](https://github.com/camillodantas), especialista em SEO para IA e CEO da Success Makers. [camillodantas.com](https://camillodantas.com)
