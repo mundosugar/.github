@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+<rect width="1280" height="320" fill="#14202b"/>
+<circle cx="150" cy="160" r="86" fill="none" stroke="#e8b34b" stroke-width="14"/>
+<ellipse cx="150" cy="160" rx="40" ry="86" fill="none" stroke="#2a9d8f" stroke-width="8"/>
+<path d="M64 160 H236" stroke="#2a9d8f" stroke-width="8"/>
+<circle cx="112" cy="122" r="16" fill="#f5f1e8"/><circle cx="188" cy="198" r="16" fill="#e8b34b"/>
+<text x="300" y="150" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" fill="#f5f1e8">Mundo Sugar</text>
+<text x="302" y="208" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#b9c6cf">Estudos abertos do mercado mundial de relacionamentos</text>
+</svg>
